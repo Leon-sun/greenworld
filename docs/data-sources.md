@@ -13,6 +13,16 @@ Placeholder records use:
 
 Before classroom, community, or public release, replace placeholder records with authoritative factors and add source details here.
 
+## Canadian winter heating calculator
+
+The Canadian winter-heating calculator uses published factors rather than the placeholder factor file:
+
+- Environment and Climate Change Canada 2026 provincial electricity consumption intensities.
+- Environment and Climate Change Canada 2026 marketable natural-gas, residential propane, and residential light-fuel-oil combustion factors.
+- Natural Resources Canada typical Canadian city heating-load guidance for the Quick Estimate climate profiles.
+
+The optional lifecycle value is an illustrative upstream uplift informed by the federal Fuel Life Cycle Assessment methodology. It has higher uncertainty and is kept separate from the operational result.
+
 Recommended source documentation fields:
 
 - Organization name

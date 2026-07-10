@@ -5,7 +5,7 @@ import { activityDefinitions } from "@/data/activities";
 const categoryCards = [
   { label: "Transportation", icon: CarFront, href: "/calculator/gasoline-car", note: "Car trips first" },
   { label: "Flights", icon: Plane, href: "/activities", note: "Airport model planned" },
-  { label: "Home energy", icon: Home, href: "/activities", note: "Grid factors next" },
+  { label: "Home energy", icon: Home, href: "/calculator/canadian-home-heating", note: "Canadian winter calculator" },
   { label: "Food", icon: Salad, href: "/activities", note: "Lifecycle factors next" },
   { label: "Purchases", icon: Shirt, href: "/activities", note: "Broad estimates next" }
 ];

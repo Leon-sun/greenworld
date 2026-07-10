@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GasolineCarCalculator } from "@/components/calculator/GasolineCarCalculator";
+import { CanadianHomeHeatingCalculator } from "@/components/calculator/CanadianHomeHeatingCalculator";
 import { activityDefinitions, getActivityBySlug } from "@/data/activities";
 
 export function generateStaticParams() {
@@ -19,7 +20,7 @@ export default async function CalculatorPage({
     notFound();
   }
 
-  if (activitySlug !== "gasoline-car") {
+  if (activitySlug !== "gasoline-car" && activitySlug !== "canadian-home-heating") {
     return (
       <main className="mx-auto w-full max-w-4xl px-5 pb-16 pt-8 sm:px-8">
         <section className="scribble-panel scribble-paper p-6 sm:p-8">
@@ -37,6 +38,14 @@ export default async function CalculatorPage({
             </Link>
           </div>
         </section>
+      </main>
+    );
+  }
+
+  if (activitySlug === "canadian-home-heating") {
+    return (
+      <main className="mx-auto w-full max-w-7xl px-5 pb-16 pt-8 sm:px-8">
+        <CanadianHomeHeatingCalculator />
       </main>
     );
   }

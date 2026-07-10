@@ -47,13 +47,13 @@ export const activityDefinitions: ActivityDefinition[] = [
     calculatorReady: false
   },
   {
-    slug: "natural-gas-heating",
-    name: "Natural gas heating",
+    slug: "canadian-home-heating",
+    name: "Canadian winter heating",
     category: "Home energy",
-    description: "Convert natural gas use into energy and estimate combustion emissions.",
-    inputUnit: "Cubic metres, therms, or kWh",
-    typicalRange: "Depends on unit and heating use",
-    calculatorReady: false
+    description: "Estimate winter home-heating emissions by Canadian province, climate, home, and heating system.",
+    inputUnit: "Location, home size, heating system, or actual utility use",
+    typicalRange: "Strongly dependent on climate, home type, fuel, and provincial grid",
+    calculatorReady: true
   },
   {
     slug: "food",
